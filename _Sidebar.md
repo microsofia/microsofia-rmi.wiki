@@ -1,0 +1,6 @@
+* [[Main concepts]]
+* [[Everything is a server!]]
+* [[Configuration]]
+* [[Client interests in exported objects]]
+* [[Comparison with Java RMI implementation]]
+* [[Possible enhancements and next steps]]
