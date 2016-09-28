@@ -1,1 +1,1 @@
-Welcome to the microsofia-rmi wiki!
+microsofia-rmi is an RMI implementation using as transport layer Netty.
